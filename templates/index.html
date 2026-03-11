@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Campus Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Smart Campus Chatbot</h1>
+      <p class="subtitle">NLP + Retrieval-Augmented Generation untuk layanan informasi akademik terpadu.</p>
+
+      <section id="chat-box" class="chat-box"></section>
+
+      <form id="chat-form" class="chat-form">
+        <input id="message" type="text" placeholder="Contoh: kapan jadwal isi KRS?" required />
+        <button type="submit">Kirim</button>
+      </form>
+    </main>
+
+    <script>
+      const chatBox = document.getElementById('chat-box');
+      const chatForm = document.getElementById('chat-form');
+      const messageInput = document.getElementById('message');
+
+      const addBubble = (text, role) => {
+        const bubble = document.createElement('div');
+        bubble.className = `bubble ${role}`;
+        bubble.innerText = text;
+        chatBox.appendChild(bubble);
+        chatBox.scrollTop = chatBox.scrollHeight;
+      };
+
+      addBubble('Halo! Saya siap membantu informasi akademik kampus Anda.', 'bot');
+
+      chatForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const message = messageInput.value.trim();
+        if (!message) return;
+
+        addBubble(message, 'user');
+        messageInput.value = '';
+
+        const response = await fetch('/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message })
+        });
+
+        const data = await response.json();
+        if (data.error) {
+          addBubble(data.error, 'bot');
+          return;
+        }
+        addBubble(data.response, 'bot');
+      });
+    </script>
+  </body>
+</html>

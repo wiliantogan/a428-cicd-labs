@@ -1,0 +1,62 @@
+[
+  {
+    "id": "KB001",
+    "title": "Kalender Akademik Semester Ganjil",
+    "content": "Perkuliahan semester ganjil dimulai pada minggu kedua September dan berakhir pada minggu ketiga Januari. UTS dilaksanakan pada minggu kedua November, sedangkan UAS pada minggu kedua Januari.",
+    "source": "Biro Akademik"
+  },
+  {
+    "id": "KB002",
+    "title": "Pengisian KRS Online",
+    "content": "Mahasiswa dapat mengisi KRS melalui portal akademik pada minggu pertama setiap awal semester. Pengisian KRS wajib disetujui dosen wali sebelum periode berakhir.",
+    "source": "Portal Akademik"
+  },
+  {
+    "id": "KB003",
+    "title": "Batas Minimal Kehadiran",
+    "content": "Mahasiswa wajib memenuhi minimal 75 persen kehadiran untuk dapat mengikuti Ujian Akhir Semester pada setiap mata kuliah.",
+    "source": "Peraturan Akademik"
+  },
+  {
+    "id": "KB004",
+    "title": "Pengajuan Cuti Akademik",
+    "content": "Pengajuan cuti akademik dilakukan melalui sistem informasi akademik maksimal dua minggu sebelum awal perkuliahan dengan melampirkan alasan dan bukti pendukung.",
+    "source": "Biro Administrasi Akademik"
+  },
+  {
+    "id": "KB005",
+    "title": "Pembayaran UKT",
+    "content": "Pembayaran UKT dilakukan melalui virtual account bank mitra sesuai nominal yang tertera di portal keuangan. Batas akhir pembayaran adalah satu minggu sebelum KRS ditutup.",
+    "source": "Bagian Keuangan"
+  },
+  {
+    "id": "KB006",
+    "title": "Layanan Surat Aktif Kuliah",
+    "content": "Permohonan surat aktif kuliah diajukan melalui layanan administrasi daring. Surat diproses maksimal tiga hari kerja setelah data diverifikasi.",
+    "source": "Layanan Administrasi Mahasiswa"
+  },
+  {
+    "id": "KB007",
+    "title": "Akses Wi-Fi Kampus",
+    "content": "Akun Wi-Fi kampus menggunakan username NIM dan kata sandi portal mahasiswa. Jika lupa kata sandi, mahasiswa dapat melakukan reset melalui helpdesk TIK.",
+    "source": "UPT TIK"
+  },
+  {
+    "id": "KB008",
+    "title": "Jadwal Bimbingan Akademik",
+    "content": "Bimbingan akademik dijadwalkan minimal dua kali setiap semester: sebelum pengisian KRS dan sebelum ujian akhir semester.",
+    "source": "Program Studi"
+  },
+  {
+    "id": "KB009",
+    "title": "Program MBKM",
+    "content": "Mahasiswa dapat mengikuti program MBKM maksimal dua semester dengan konversi sks sesuai ketentuan kurikulum program studi.",
+    "source": "Kantor MBKM"
+  },
+  {
+    "id": "KB010",
+    "title": "Kontak Helpdesk Akademik",
+    "content": "Helpdesk akademik tersedia pada hari kerja pukul 08.00 sampai 16.00 melalui email akademik@kampus.ac.id dan nomor WhatsApp resmi layanan.",
+    "source": "Pusat Layanan Terpadu"
+  }
+]
