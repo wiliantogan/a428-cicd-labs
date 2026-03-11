@@ -1,0 +1,122 @@
+{
+  "intents": [
+    {
+      "tag": "salam",
+      "patterns": [
+        "halo",
+        "hai",
+        "selamat pagi",
+        "selamat siang",
+        "pagi chatbot"
+      ],
+      "responses": [
+        "Halo! Saya Smart Campus Bot. Ada informasi akademik yang ingin Anda tanyakan?",
+        "Hai, saya siap membantu informasi akademik kampus Anda."
+      ]
+    },
+    {
+      "tag": "krs",
+      "patterns": [
+        "kapan isi krs",
+        "jadwal krs online",
+        "cara pengisian krs",
+        "persetujuan dosen wali"
+      ],
+      "responses": [
+        "Pengisian KRS biasanya dilakukan di awal semester melalui portal akademik dan membutuhkan persetujuan dosen wali.",
+        "Silakan isi KRS pada periode yang ditentukan di portal, lalu ajukan validasi ke dosen wali."
+      ]
+    },
+    {
+      "tag": "ukt",
+      "patterns": [
+        "cara bayar ukt",
+        "batas pembayaran ukt",
+        "virtual account ukt",
+        "info biaya kuliah"
+      ],
+      "responses": [
+        "Pembayaran UKT dilakukan via virtual account bank mitra sesuai nominal pada portal keuangan.",
+        "Mohon selesaikan pembayaran UKT sebelum batas akhir agar proses KRS tidak terkendala."
+      ]
+    },
+    {
+      "tag": "cuti",
+      "patterns": [
+        "bagaimana cara cuti",
+        "pengajuan cuti akademik",
+        "syarat cuti kuliah",
+        "cuti semester"
+      ],
+      "responses": [
+        "Pengajuan cuti dilakukan melalui sistem informasi akademik sebelum perkuliahan dimulai.",
+        "Silakan ajukan cuti dengan alasan yang jelas dan dokumen pendukung melalui portal akademik."
+      ]
+    },
+    {
+      "tag": "surat_aktif",
+      "patterns": [
+        "minta surat aktif kuliah",
+        "cara mengurus surat mahasiswa aktif",
+        "permohonan surat aktif",
+        "berapa lama proses surat aktif"
+      ],
+      "responses": [
+        "Permohonan surat aktif kuliah dapat diajukan melalui layanan administrasi daring.",
+        "Surat aktif kuliah diproses setelah verifikasi data administrasi mahasiswa."
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "cara login wifi kampus",
+        "akun internet kampus",
+        "lupa password wifi",
+        "akses wifi"
+      ],
+      "responses": [
+        "Akses Wi-Fi kampus menggunakan NIM dan kata sandi portal mahasiswa.",
+        "Jika lupa kata sandi Wi-Fi, silakan reset melalui helpdesk TIK."
+      ]
+    },
+    {
+      "tag": "mbkm",
+      "patterns": [
+        "informasi mbkm",
+        "berapa semester mbkm",
+        "konversi sks mbkm",
+        "program kampus merdeka"
+      ],
+      "responses": [
+        "Program MBKM dapat diikuti maksimal dua semester sesuai kebijakan kurikulum.",
+        "Konversi SKS MBKM mengikuti panduan dari program studi dan kantor MBKM."
+      ]
+    },
+    {
+      "tag": "kehadiran",
+      "patterns": [
+        "minimal kehadiran berapa",
+        "syarat ikut uas",
+        "presensi kuliah",
+        "aturan absensi"
+      ],
+      "responses": [
+        "Mahasiswa perlu memenuhi persentase kehadiran minimum agar dapat mengikuti UAS.",
+        "Silakan jaga kehadiran kuliah sesuai aturan akademik yang berlaku."
+      ]
+    },
+    {
+      "tag": "kontak",
+      "patterns": [
+        "kontak helpdesk akademik",
+        "email akademik",
+        "jam layanan akademik",
+        "nomor layanan kampus"
+      ],
+      "responses": [
+        "Helpdesk akademik tersedia pada hari kerja melalui email resmi dan WhatsApp layanan.",
+        "Anda dapat menghubungi pusat layanan terpadu pada jam operasional kampus."
+      ]
+    }
+  ]
+}
